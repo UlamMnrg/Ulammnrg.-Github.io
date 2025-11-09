@@ -1,2 +1,1 @@
-
-#Running lyrisc {To the Bone}
+{To the Bone}
